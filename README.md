@@ -1,5 +1,7 @@
-## Hi there 👋
+# About me 👋
 
+- I am currently in GitHub learning mode
+- I am also learning to use Markdown
 <!--
 **kofoster/kofoster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
